@@ -145,6 +145,8 @@ def quand_vague_finie(numero, vie):
         bonus = 15
     else:
         bonus = 0
+    if vie < 5:
+        afficher("Serveur en danger !", "danger")
     return bonus
 
 
