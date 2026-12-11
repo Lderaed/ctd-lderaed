@@ -189,5 +189,7 @@ def vague(numero):
 
 
 creer_defense("laser", nom="Laser SOC", prix=70, degats=10, portee=150, cadence=2, couleur="violet", forme="tourelle")
+creer_amelioration("laser", "A", nom="Tir rapide", prix=50, cadence=1)
+creer_amelioration("laser", "B", nom="Longue portee", prix=45, portee=40)
 
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
